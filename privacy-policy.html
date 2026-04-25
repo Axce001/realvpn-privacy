@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Real VPN</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1219;
+      color: #c8d0dc;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0d1219 0%, #111927 100%);
+      border-bottom: 1px solid #1e2a3a;
+      padding: 32px 16px 28px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: #5a6a80;
+      margin-top: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #0e2a20;
+      border: 1px solid #1a5c38;
+      color: #2abba0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-top: 14px;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 40px auto 0;
+    }
+
+    section {
+      background: #131c28;
+      border: 1px solid #1e2a3a;
+      border-radius: 14px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2 .icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      background: #0e2a20;
+      border: 1px solid #1a5c38;
+      flex-shrink: 0;
+    }
+
+    section p, section li {
+      font-size: 14px;
+      color: #8a9ab0;
+      margin-bottom: 8px;
+    }
+
+    section ul {
+      padding-left: 18px;
+    }
+
+    section li::marker { color: #2abba0; }
+
+    .highlight {
+      background: #0e2a20;
+      border-left: 3px solid #2abba0;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #7ac8b8;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #3a4a5a;
+    }
+
+    footer a { color: #2abba0; text-decoration: none; }
+
+    @media (max-width: 480px) {
+      section { padding: 20px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Real VPN</h1>
+  <p>Privacy Policy</p>
+  <div class="badge">NO LOGS · NO TRACKING · NO ADS</div>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="icon">📋</span>Overview</h2>
+    <p>
+      Real VPN ("we", "our", "the app") is committed to protecting your privacy.
+      This policy explains what data we handle, how we use it, and what we never do.
+    </p>
+    <p>
+      <strong style="color:#c8d0dc">Last updated: April 2026</strong>
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🚫</span>What We Do NOT Collect</h2>
+    <ul>
+      <li>Your browsing history or visited websites</li>
+      <li>DNS queries made through the VPN</li>
+      <li>IP addresses assigned to your device</li>
+      <li>Connection timestamps or session durations</li>
+      <li>Bandwidth usage per user</li>
+      <li>Any personally identifiable information via the VPN tunnel</li>
+    </ul>
+    <div class="highlight">
+      We operate a strict <strong>no-log policy</strong>. Your internet activity through the VPN tunnel is never recorded, stored, or shared.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔐</span>What We Store Locally (On Your Device)</h2>
+    <ul>
+      <li>Your WireGuard private/public key pair — encrypted in secure storage, never sent to our servers</li>
+      <li>Your preferred settings (auto-connect, DNS protection) — stored locally in app preferences</li>
+      <li>Selected VPN server — stored locally</li>
+    </ul>
+    <p>
+      You can delete all locally stored data at any time by uninstalling the app.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">☁️</span>What Our Servers Store</h2>
+    <p>
+      To provide the VPN service, our backend (hosted on Supabase) stores:
+    </p>
+    <ul>
+      <li>An anonymous session ID — randomly generated, not linked to your identity</li>
+      <li>Your WireGuard <strong>public key</strong> — used to register you as a VPN peer</li>
+      <li>Your assigned VPN tunnel IP (e.g. 10.8.0.x) — a private, internal address</li>
+    </ul>
+    <p style="margin-top:10px">
+      We do <strong style="color:#c8d0dc">not</strong> require account registration, email, name, or any personal information to use the app.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🌐</span>Third-Party Services</h2>
+    <ul>
+      <li>
+        <strong style="color:#c8d0dc">Supabase</strong> — used for anonymous session management and server configuration.
+        <a href="https://supabase.com/privacy" style="color:#2abba0">Supabase Privacy Policy</a>
+      </li>
+      <li>
+        <strong style="color:#c8d0dc">WireGuard®</strong> — open-source VPN protocol used for the tunnel. No data is shared with WireGuard.
+      </li>
+    </ul>
+    <p style="margin-top:10px">
+      We do not use advertising SDKs, analytics trackers, or any data brokers.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🛡️</span>Security</h2>
+    <p>
+      All VPN traffic is encrypted using WireGuard's modern cryptography (ChaCha20, Poly1305, Curve25519).
+      Your private key never leaves your device. Communication between the app and our backend uses HTTPS/TLS.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">👶</span>Children's Privacy</h2>
+    <p>
+      Real VPN is not directed at children under 13 years of age. We do not knowingly collect any information from children.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">✏️</span>Changes to This Policy</h2>
+    <p>
+      We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of the app after changes constitutes acceptance of the new policy.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📬</span>Contact</h2>
+    <p>
+      Questions about this privacy policy? Contact us at:
+    </p>
+    <p style="margin-top:8px">
+      <strong style="color:#c8d0dc">Email:</strong>
+      <a href="mailto:cyberdefence28@gmail.com" style="color:#2abba0">cyberdefence28@gmail.com</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Real VPN · All rights reserved</p>
+  <p style="margin-top:6px">Built with WireGuard® · Privacy first</p>
+</footer>
+
+</body>
+</html>
